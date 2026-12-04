@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "499062814098",
+    "project_id": "capstone-patrick",
+    "storage_bucket": "capstone-patrick.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499062814098:android:d9a560f29f3c29d2853d4b",
+        "android_client_info": {
+          "package_name": "com.example.capstone_patrick"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFXY0VnGks1hsQgCdqZyo4e6F3YOyokTw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
